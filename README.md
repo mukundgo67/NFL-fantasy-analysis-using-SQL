@@ -12,7 +12,7 @@ How to read the numbers
 Every comparison in this project was checked against the noise in the data. A gap is treated as real only if it is bigger than about twice its standard error (SE), roughly the size a difference would reach by luck 1 time in 20. Where a result falls inside that "luck zone", the write-ups say so and don't claim a finding. This is a rule of thumb, not proof, and several results below are labeled "suggestive" for that reason.
 
 Five findings
-1. Underdogs pass more because favorites run more, not because underdogs throw more
+**1. Underdogs pass more because favorites run more, not because underdogs throw more**
 
 Question: how does the pass/run mix change for 7+ point favorites vs 7+ point underdogs? (Q8)
 
@@ -22,8 +22,7 @@ So what: team rushing volume depends on the spread. A running back on a heavy fa
 
 Query | Results | Full write-up
 
-2. The wind penalty on passing starts at 10 mph, not 15
-
+**2. The wind penalty on passing starts at 10 mph, not 15**
 Question: does yards per pass attempt fall once the wind passes about 15 mph? (Q9)
 
 Across 567 outdoor games, yards per attempt was flat from calm to 5-9 mph (7.14 and 7.25), then fell to 6.79 at 10-14 mph, a gap beyond the noise. The 15+ mph bucket (6.72) was no worse than 10-14. Completion percentage also fell by about 2 points from 10 mph.
@@ -32,7 +31,7 @@ So what: the common 15 mph rule of thumb sets the line too high. The effect is m
 
 Query | Results | Full write-up
 
-3. Outdoor games score least, and roofed games run above their totals
+**3. Outdoor games score least, and roofed games run above their totals**
 
 Questions: how does fantasy scoring vary by roof type (Q3), and does the over/under hold up (Q10)?
 
@@ -42,7 +41,7 @@ So what: roofed games help passers most, and the betting market looks to have un
 
 Q3 write-up | Q10 write-up
 
-4. No team reliably beats what the market implies
+**4. No team reliably beats what the market implies**
 
 Question: who beats what their team's spread implies? (Q12)
 
@@ -52,7 +51,7 @@ So what: claims that a given offense "always outscores its number" aren't suppor
 
 Query | Results | Full write-up
 
-5. The "most volatile" WRs are mostly low-floor receivers
+**5. The "most volatile" WRs are mostly low-floor receivers**
 
 Question: which WRs have the biggest boom/bust swings? (Q11)
 
